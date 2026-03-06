@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title> Notas Inspiradas </title>
+<link rel="stylesheet" href="Style.css">
+</head>
+
+<body>
+
+<h1> Notas Inspiradas </h1>
+
+<!-- FRASE -->
+<div class="quote-box">
+    <p id="quote"> Cargando notas... </p>
+    <span id="author"></span>
+    <br>
+    <button id="newQuote"> Nueva Frase </button>
+</div>
+
+<!-- FORMULARIO -->
+<div class="form">
+    <input type="text" id="noteInput" placeholder=" Escribe una nota... ">
+    <button id="addNote"> Agregar Nota </button>
+</div>
+
+<!-- ESTADISTICAS -->
+<div class="stats">
+    <p> Total: <span id="total">0</span></p>
+    <p> Importantes: <span id="important">0</span></p>
+    <p> No importantes: <span id="normal">0</span></p>
+</div>
+
+<!-- LISTA -->
+<ul id="notesList"></ul>
+
+<script src="Script.js"></script>
+</body>
+</html>

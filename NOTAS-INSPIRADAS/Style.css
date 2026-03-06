@@ -1,0 +1,66 @@
+body{
+font-family: Arial;
+background:#000000;
+color:rgb(185, 185, 185);
+text-align:center;
+}
+
+.quote-box{
+background:#413f3f;
+padding:15px;
+margin:15px;
+border-radius:25px;
+}
+
+button{
+padding: 8px, 12px;
+margin: 15px;
+border:none;
+border-radius:10px;
+cursor:pointer;
+}
+
+#addNote{
+background:#1827f8;
+color:white;
+}
+
+#newQuote{
+background:#0145ff;
+color:rgb(255, 255, 255);
+}
+
+ul{
+list-style:none;
+padding:0;
+}
+
+li{
+background:#575656;
+margin: 15px;
+padding:15px;
+border-radius:25px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+transition:0.3s;
+}
+
+.important{
+background:#eeff00;
+}
+
+.delete{
+background:#fc0032;
+color:white;
+}
+
+.star{
+background:#003cff;
+}
+
+.fade-out{
+opacity:0;
+transform:translateX(50px);
+transition:0.4s;
+}
